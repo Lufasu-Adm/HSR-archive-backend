@@ -17,7 +17,7 @@ This repository hosts the **Backend API**.\
 To see the User Interface (Next.js), please visit the client
 repository:\
 👉 **[HSR-Archive-frontend
-(Frontend)](https://github.com/USERNAME_KAMU/nexus-frontend)**
+(Frontend)](https://github.com/Lufasu-Adm/HSR-archive-frontend)**
 
 *(Replace `USERNAME_KAMU` and `nexus-frontend` with your actual GitHub
 username and repo name)*
