@@ -1,4 +1,4 @@
-# 🌌 Nexus Archive API
+# 🌌 HSR Archive API
 
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -16,7 +16,7 @@
 This repository hosts the **Backend API**.\
 To see the User Interface (Next.js), please visit the client
 repository:\
-👉 **[Nexus Archive Client
+👉 **[HSR-Archive-frontend
 (Frontend)](https://github.com/USERNAME_KAMU/nexus-frontend)**
 
 *(Replace `USERNAME_KAMU` and `nexus-frontend` with your actual GitHub
@@ -26,7 +26,7 @@ username and repo name)*
 
 ## ⚔️ Project Overview
 
-**Nexus Archive** is a modern game database designed for *Honkai: Star
+**HSR-Archive** is a modern game database designed for *Honkai: Star
 Rail*. Unlike traditional SQL schemas, this backend utilizes
 **PostgreSQL JSONB** columns to store complex, variable data such as
 character skills, scaling multipliers, and tier list rankings without
@@ -61,8 +61,8 @@ Follow these steps to set up the backend locally.
 ### 1. Clone the Repository
 
 ``` bash
-git clone https://github.com/USERNAME_KAMU/nexus-backend.git
-cd nexus-backend
+git clone https://github.com/Lufasu-Adm/HSR-archive-backend.git
+cd HSR-archive-backend
 ```
 
 ### 2. Install Dependencies
