@@ -19,7 +19,7 @@ repository:\
 👉 **[HSR-Archive-frontend
 (Frontend)](https://github.com/Lufasu-Adm/HSR-archive-frontend)**
 
-*(Replace `USERNAME_KAMU` and `nexus-frontend` with your actual GitHub
+*(Replace `USERNAME_KAMU` and `HSR-archive-frontend` with your actual GitHub
 username and repo name)*
 
 ------------------------------------------------------------------------
