@@ -44,9 +44,9 @@ altering the database schema.
 
 ## 🛠️ Tech Stack
 
--   **Framework:** Laravel 11\
--   **Database:** PostgreSQL (Primary)\
--   **Language:** PHP 8.2+\
+-   **Framework:** Laravel 11
+-   **Database:** PostgreSQL (Primary)
+-   **Language:** PHP 8.2+
 -   **Tools:** Artisan, Composer
 
 ------------------------------------------------------------------------
